@@ -1,0 +1,5 @@
+# Library Management System - Requirements
+# This project has no external dependencies.
+# Only Python standard library is used.
+
+# Python 3.6+
